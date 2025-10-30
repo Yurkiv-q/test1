@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font: 14px/1.5 Arial, sans-serif;
+  background: #fafafa;
+  color: #000;
+}
+
+.app-container {
+  max-width: 800px;
+  margin: 20px auto;
+  border: 1px solid #ccc;
+}
+
+.header {
+  padding: 12px;
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: bold;
+  border-bottom: 1px solid #ccc;
+}
+
+.search-bar {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+.search-input {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #aaa;
+}
+
+.address-form {
+  padding: 12px;
+  border-bottom: 1px solid #ccc;
+}
+
+.address-form h2 {
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+
+.form-grid {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 3px;
+  font-weight: bold;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 5px;
+  border: 1px solid #aaa;
+}
+
+.input-error {
+  border: 1px solid red !important;
+}
+
+.error-message {
+  color: red;
+  font-size: 0.8rem;
+  margin-top: 2px;
+}
+
+.btn-submit {
+  margin-top: 8px;
+  padding: 6px 12px;
+  background: #000;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.table-container {
+  padding: 12px;
+}
+
+.address-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.address-table th {
+  padding: 6px 8px;
+  border-bottom: 2px solid #000;
+  text-align: left;
+  font-weight: bold;
+}
+
+.address-table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #ccc;
+}
+
+.no-data {
+  text-align: center;
+  padding: 20px;
+  color: #555;
+  font-style: italic;
+}
+
+.btn-edit,
+.btn-delete,
+.btn-save,
+.btn-cancel {
+  padding: 4px 8px;
+  margin-right: 4px;
+  border: 1px solid #000;
+  background: #fff;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.btn-delete {
+  color: red;
+}
+
+.btn-save {
+  background: #000;
+  color: #fff;
+}
+
+.editable-row input {
+  width: 100%;
+  padding: 4px;
+  border: 1px solid #aaa;
+}
+
+.error-message-inline {
+  color: red;
+  font-size: 0.75rem;
+  margin-top: 1px;
+}
+
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
